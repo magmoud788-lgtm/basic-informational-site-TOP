@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bruce | Home</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      color: #f5f7fa;
+      background:
+        radial-gradient(circle at 20% 20%, #183b5b 0, transparent 30%),
+        radial-gradient(circle at 80% 80%, #163d36 0, transparent 30%),
+        #070b14;
+      overflow-x: hidden;
+    }
+
+    header {
+      width: 90%;
+      max-width: 1100px;
+      margin: 25px auto;
+      padding: 18px 25px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+
+      background: rgba(18, 26, 45, 0.7);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      backdrop-filter: blur(12px);
+
+      animation: slideDown 0.8s ease;
+    }
+
+    header a {
+      color: #dce6f7;
+      text-decoration: none;
+      padding: 10px 17px;
+      border-radius: 10px;
+      transition: 0.25s ease;
+    }
+
+    header a:hover {
+      background: #66e3c4;
+      color: #071713;
+      transform: translateY(-3px);
+    }
+
+    main {
+      min-height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      max-width: 850px;
+      animation: fadeUp 1s ease;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 15px;
+      border: 1px solid #66e3c4;
+      border-radius: 30px;
+      color: #66e3c4;
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 8vw, 7rem);
+      line-height: 0.95;
+      letter-spacing: -5px;
+    }
+
+    h1 span {
+      color: #66e3c4;
+    }
+
+    .description {
+      max-width: 650px;
+      margin: 30px auto;
+      color: #9eabc0;
+      font-size: 1.2rem;
+      line-height: 1.8;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-weight: bold;
+      transition: 0.25s ease;
+    }
+
+    .primary {
+      background: #66e3c4;
+      color: #071713;
+    }
+
+    .secondary {
+      border: 1px solid #33415c;
+      color: white;
+    }
+
+    .button:hover {
+      transform: translateY(-4px);
+    }
+
+    .primary:hover {
+      background: #42c8a7;
+      box-shadow: 0 10px 35px rgba(102, 227, 196, 0.25);
+    }
+
+    .secondary:hover {
+      background: #121a2d;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="/">Home</a>
+    <a href="/about">About Me</a>
+    <a href="/contac-me">Contact Me</a>
+  </header>
+
+  <main>
+    <section class="hero">
+
+      <div class="tag">DEVELOPER • BUILDER • LEARNER</div>
+
+      <h1>
+        Building<br>
+        <span>Software.</span>
+      </h1>
+
+      <p class="description">
+        I love coding, programming, building software and turning
+        ideas into SaaS products.
+      </p>
+
+      <div class="buttons">
+        <a class="button primary" href="/about">
+          About Me
+        </a>
+
+        <a class="button secondary" href="/contac-me">
+          See My Projects
+        </a>
+      </div>
+
+    </section>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      color: #f5f7fa;
+      background:
+        radial-gradient(circle at 80% 10%, #173c59, transparent 30%),
+        #070b14;
+    }
+
+    header {
+      width: 90%;
+      max-width: 1100px;
+      margin: 25px auto;
+      padding: 18px;
+
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+
+      background: rgba(18, 26, 45, 0.8);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+
+      animation: drop 0.7s ease;
+    }
+
+    header a {
+      color: #dce6f7;
+      text-decoration: none;
+      padding: 10px 17px;
+      border-radius: 10px;
+      transition: 0.25s;
+    }
+
+    header a:hover {
+      background: #66e3c4;
+      color: #071713;
+      transform: translateY(-3px);
+    }
+
+    main {
+      width: 90%;
+      max-width: 900px;
+      margin: 90px auto;
+      animation: appear 1s ease;
+    }
+
+    .card {
+      padding: 50px;
+      background: rgba(18, 26, 45, 0.75);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 25px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.3);
+    }
+
+    .label {
+      color: #66e3c4;
+      letter-spacing: 3px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      margin: 15px 0 30px;
+      letter-spacing: -4px;
+    }
+
+    p {
+      color: #a8b3c7;
+      font-size: 1.15rem;
+      line-height: 1.9;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .skill {
+      padding: 10px 16px;
+      background: #18233b;
+      border: 1px solid #293751;
+      border-radius: 30px;
+      transition: 0.25s;
+    }
+
+    .skill:hover {
+      border-color: #66e3c4;
+      transform: translateY(-4px);
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes drop {
+      from {
+        opacity: 0;
+        transform: translateY(-25px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="/">Home</a>
+    <a href="/about">About Me</a>
+    <a href="/contac-me">Contact Me</a>
+  </header>
+
+  <main>
+    <section class="card">
+
+      <div class="label">ABOUT ME</div>
+
+      <h1>I build things.</h1>
+
+      <p>
+        I love coding and programming, especially the process of
+        taking an idea and turning it into something that actually works.
+      </p>
+
+      <p>
+        I'm learning software development and exploring the world of
+        SaaS, web applications and entrepreneurship.
+      </p>
+
+      <div class="skills">
+        <div class="skill">JavaScript</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Git</div>
+        <div class="skill">SaaS</div>
+      </div>
+
+    </section>
+  </main>
+
+</body>
+</html>

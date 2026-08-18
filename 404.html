@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 | Lost</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      font-family: Arial, sans-serif;
+      color: #f5f7fa;
+
+      background:
+        radial-gradient(circle at center, #17243d 0, #070b14 55%);
+
+      overflow: hidden;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 800px;
+      text-align: center;
+      animation: appear 1s ease;
+    }
+
+    .number {
+      position: relative;
+      font-size: clamp(8rem, 25vw, 18rem);
+      line-height: 0.8;
+      font-weight: 900;
+      letter-spacing: -15px;
+
+      color: transparent;
+      -webkit-text-stroke: 2px #66e3c4;
+
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .number::after {
+      content: "404";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+
+      color: rgba(102, 227, 196, 0.08);
+      -webkit-text-stroke: 0;
+
+      transform: translate(10px, 10px);
+      z-index: -1;
+    }
+
+    h1 {
+      margin: 40px 0 15px;
+      font-size: 2.5rem;
+    }
+
+    p {
+      margin: 0 auto;
+      max-width: 550px;
+      color: #9eabc0;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .home {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 28px;
+
+      background: #66e3c4;
+      color: #071713;
+
+      text-decoration: none;
+      font-weight: bold;
+
+      border-radius: 12px;
+      transition: 0.25s ease;
+    }
+
+    .home:hover {
+      background: #42c8a7;
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(102, 227, 196, 0.2);
+    }
+
+    .dot {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      background: #66e3c4;
+      border-radius: 50%;
+      opacity: 0.5;
+      animation: drift 8s linear infinite;
+    }
+
+    .dot:nth-child(1) {
+      left: 10%;
+      top: 20%;
+    }
+
+    .dot:nth-child(2) {
+      left: 80%;
+      top: 30%;
+      animation-delay: 2s;
+    }
+
+    .dot:nth-child(3) {
+      left: 25%;
+      top: 75%;
+      animation-delay: 4s;
+    }
+
+    .dot:nth-child(4) {
+      left: 90%;
+      top: 80%;
+      animation-delay: 1s;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    @keyframes drift {
+      0% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-80px);
+      }
+
+      100% {
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="dot"></div>
+  <div class="dot"></div>
+  <div class="dot"></div>
+  <div class="dot"></div>
+
+  <main class="container">
+
+    <div class="number">404</div>
+
+    <h1>You've entered the unknown.</h1>
+
+    <p>
+      This route doesn't exist.
+      Node looked everywhere and came back empty-handed.
+    </p>
+
+    <a class="home" href="/">
+      ← Return Home
+    </a>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      color: #f5f7fa;
+      background:
+        radial-gradient(circle at 20% 80%, #173d35, transparent 30%),
+        #070b14;
+    }
+
+    header {
+      width: 90%;
+      max-width: 1100px;
+      margin: 25px auto;
+      padding: 18px;
+
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+
+      background: rgba(18, 26, 45, 0.8);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+
+      animation: slideDown 0.7s ease;
+    }
+
+    header a {
+      color: #dce6f7;
+      text-decoration: none;
+      padding: 10px 17px;
+      border-radius: 10px;
+      transition: 0.25s;
+    }
+
+    header a:hover {
+      background: #66e3c4;
+      color: #071713;
+      transform: translateY(-3px);
+    }
+
+    main {
+      width: 90%;
+      max-width: 900px;
+      margin: 100px auto;
+      animation: fadeUp 0.9s ease;
+    }
+
+    .card {
+      padding: 55px;
+      text-align: center;
+      background: rgba(18, 26, 45, 0.8);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 25px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.3);
+    }
+
+    .label {
+      color: #66e3c4;
+      letter-spacing: 3px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 7vw, 5rem);
+      margin: 15px 0;
+      letter-spacing: -4px;
+    }
+
+    p {
+      color: #a8b3c7;
+      font-size: 1.15rem;
+      line-height: 1.8;
+    }
+
+    .github {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 16px 28px;
+
+      color: #071713;
+      background: #66e3c4;
+
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 12px;
+
+      transition: 0.25s;
+    }
+
+    .github:hover {
+      background: #42c8a7;
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(102, 227, 196, 0.2);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-25px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="/">Home</a>
+    <a href="/about">About Me</a>
+    <a href="/contac-me">Contact Me</a>
+  </header>
+
+  <main>
+    <section class="card">
+
+      <div class="label">PROJECTS</div>
+
+      <h1>Let's build.</h1>
+
+      <p>
+        Here's one of my projects from my journey through
+        The Odin Project.
+      </p>
+
+      <a
+        class="github"
+        href="https://github.com/magmoud788-lgtm/battleship-project-TOP/actions/"
+      >
+        View My Battleship Project →
+      </a>
+
+    </section>
+  </main>
+
+</body>
+</html>
