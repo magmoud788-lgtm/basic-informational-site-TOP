@@ -1,40 +1,40 @@
-const http = require('node:http');
 const fs = require('node:fs');
+const express = require('express');
+const app = express();
 
-  const displayinghtml = http.createServer((req, res) => {
-  if(req.url === '/') {
+    app.get('/', (req, res) => 
     fs.readFile('index.html', 'utf8', (err, data) => {
       if(err) {
         console.log(err)
       } else {
-        res.end(data)
-      }
+        res.send(data)
+      } 
     })
-  } else if(req.url === '/contac-me') {
+    )
+  
+    app.get('/contac-me', (req, res) => 
     fs.readFile('contac-me.html', 'utf8', (err, data) => {
       if(err) {
         console.log(err)
       } else {
-        res.end(data)
+        res.send(data)
       }
     })
-  }
-  else if(req.url === '/about') {
-    fs.readFile('about.html', 'utf8', (err, data) => {
+    );
+
+  app.get('/about', (req, res) => 
+  fs.readFile('about.html', 'utf8', (err, data) => {
       if(err) {
         console.log(err)
       } else {
-        res.end(data)
+        res.send(data)
       }
-    })
-  } else {
-    fs.readFile('404.html', 'utf8', (err, data) => {
+    }));
+   app.get('/404', (req, res) => 
+  fs.readFile('404.html', 'utf8', (err, data) => {
       if(err) {
         console.log(err)
       } else {
-        res.end(data);
+        res.send(data);
       }
-    })
-  }
-  
- }).listen(7777);
+    })).listen(7777);
